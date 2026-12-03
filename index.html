@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d0e">
+  <meta name="description" content="RIDEQUEST by MILES_UNITE — rides, adventures and rider community.">
+  <title>RIDEQUEST | Ride. Explore. Experience.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">RQ</span><span><b>RIDEQUEST</b><small>BY MILES_UNITE</small></span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#rides" data-i18n="navRides">Rides</a>
+    <a href="#draw" data-i18n="navDraw">Lucky Draw</a>
+    <a href="#community" data-i18n="navCommunity">Community</a>
+    <a href="#about" data-i18n="navAbout">About</a>
+    <button id="langToggle" class="lang-toggle" type="button">ಕನ್ನಡ</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow" data-i18n="heroEyebrow">MILES_UNITE PRESENTS</p>
+      <h1 data-i18n="heroTitle">YOUR NEXT<br><span>ADVENTURE</span><br>STARTS HERE.</h1>
+      <p class="hero-copy" data-i18n="heroCopy">Find your ride. Meet your people. Make every mile count.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#rides" data-i18n="exploreRides">EXPLORE RIDES</a>
+        <a class="btn btn-outline" href="#draw" data-i18n="viewDraw">VIEW LUCKY DRAW</a>
+      </div>
+    </div>
+    <div class="hero-bottom"><span>RIDE · EXPLORE · EXPERIENCE</span><span>EST. FOR THE ROAD</span></div>
+  </section>
+
+  <section class="section" id="rides">
+    <div class="section-heading">
+      <div><p class="eyebrow">GET OUT THERE</p><h2 data-i18n="ridesTitle">UPCOMING RIDES</h2><p class="muted" data-i18n="ridesIntro">Choose your next escape. New rides will appear here.</p></div>
+      <a class="text-link" href="#contact" data-i18n="hostRide">HOST A RIDE ↗</a>
+    </div>
+    <div id="ridesGrid" class="cards-grid"></div>
+  </section>
+
+  <section class="draw-section" id="draw">
+    <div class="draw-copy">
+      <p class="eyebrow">RIDEQUEST CAMPAIGNS</p>
+      <h2 data-i18n="drawTitle">THE ROAD TO<br><span>BIG REWARDS.</span></h2>
+      <p data-i18n="drawCopy">Follow official campaign announcements, prize updates and winner news here.</p>
+      <span class="status-pill">CAMPAIGN INFORMATION ONLY</span>
+    </div>
+    <div class="prize-panel">
+      <div class="prize-top"><span>FEATURED CAMPAIGN</span><span class="live-dot">● UPDATE PENDING</span></div>
+      <div class="prize-bike">🏍️</div>
+      <h3>XPULSE 200 RALLY EDITION</h3>
+      <p class="muted">Featured grand prize concept</p>
+      <div class="prize-grid">
+        <span>02 · Riding jacket + pants</span><span>03 · LS2 helmet</span>
+        <span>04 · Riding shoes</span><span>05 · Riding jacket</span>
+        <span>06–10 · Riding gloves</span>
+      </div>
+      <p class="legal-note">No paid entries, payments, ticket sales, referral rewards or random draw are active. Any future campaign is subject to legal review and published terms.</p>
+    </div>
+  </section>
+
+  <section class="section community-section" id="community">
+    <div class="section-heading">
+      <div><p class="eyebrow">MORE THAN A RIDE</p><h2 data-i18n="communityTitle">THE COMMUNITY</h2><p class="muted" data-i18n="communityIntro">A place for riders, explorers and people who live for the open road.</p></div>
+    </div>
+    <div class="community-grid">
+      <article class="feature-card"><span class="feature-icon">✦</span><h3>Ride together</h3><p>Discover group rides and meet fellow motorcycle enthusiasts.</p></article>
+      <article class="feature-card"><span class="feature-icon">⌖</span><h3>Explore more</h3><p>Find scenic routes, weekend escapes and memorable destinations.</p></article>
+      <article class="feature-card"><span class="feature-icon">◎</span><h3>Share the journey</h3><p>Follow ride stories, event photos and community updates.</p></article>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div><p class="eyebrow">WHO WE ARE</p><h2>BUILT FOR<br><span>THE JOURNEY.</span></h2></div>
+    <div class="about-text"><p>RIDEQUEST is an adventure and rider community platform presented by MILES_UNITE. From weekend rides to special campaigns, this is where the next journey begins.</p><a class="text-link" href="#contact">CONNECT WITH US ↗</a></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <p class="eyebrow">LET'S HIT THE ROAD</p><h2>HAVE A RIDE IN MIND?</h2>
+    <p class="muted">Contact the team to collaborate, host a ride or ask a question.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" id="whatsappLink" href="https://wa.me/" target="_blank" rel="noopener">WHATSAPP</a>
+      <a class="btn btn-outline" id="instagramLink" href="https://instagram.com/" target="_blank" rel="noopener">INSTAGRAM</a>
+    </div>
+  </section>
+</main>
+
+<footer><a class="brand" href="#home"><span class="brand-mark">RQ</span><span><b>RIDEQUEST</b><small>BY MILES_UNITE</small></span></a><span>© <span id="year"></span> RIDEQUEST. RIDE RESPONSIBLY.</span></footer>
+<script src="script.js"></script>
+</body>
+</html>

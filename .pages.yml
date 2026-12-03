@@ -1,0 +1,53 @@
+media:
+  input: assets
+  output: /assets
+content:
+  - name: rides
+    label: Rides
+    type: file
+    path: content/rides/rides.json
+    format: json
+    fields:
+      - name: items
+        label: Ride listings
+        type: array
+        fields:
+          - name: title
+            label: Ride title
+            type: string
+            required: true
+          - name: date
+            label: Date
+            type: string
+          - name: location
+            label: Destination
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: image
+            label: Image URL
+            type: string
+          - name: registration_url
+            label: Registration link (WhatsApp or form)
+            type: string
+          - name: button_label
+            label: Button label
+            type: string
+          - name: published
+            label: Publish this ride
+            type: boolean
+  - name: site-pages
+    label: Site information
+    type: directory
+    path: content/pages
+    filename: "{primary}.json"
+    format: json
+    match: "**/*.json"
+    fields:
+      - name: title
+        label: Page title
+        type: string
+      - name: body
+        label: Content
+        type: text

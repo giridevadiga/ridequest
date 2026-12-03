@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "title": "Sample ride — replace this",
+      "date": "Date to be announced",
+      "location": "Destination TBA",
+      "description": "This is sample content. Edit or remove it in Pages CMS before publishing.",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80",
+      "registration_url": "https://wa.me/",
+      "button_label": "REGISTER / ENQUIRE",
+      "published": false
+    }
+  ]
+}
